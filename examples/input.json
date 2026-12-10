@@ -1,0 +1,6 @@
+{
+  "list_price_cents": 10000,
+  "quoted_price_cents": 9000,
+  "max_unapproved_discount_bps": 1000,
+  "approval_recorded": false
+}

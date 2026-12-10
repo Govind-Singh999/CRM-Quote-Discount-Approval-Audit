@@ -1,0 +1,6 @@
+{
+  "discount_cents": 1000,
+  "discount_bps_floor": 1000,
+  "approval_required": false,
+  "policy_pass": true
+}
